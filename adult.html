@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en-GB">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="Adult intubation preparation checklist."
+		/>
+		<title>Adult intubation checklist | Checklist Cards</title>
+		<link rel="stylesheet" href="styles.css" />
+		<script src="app.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="header-inner">
+				<a class="brand" href="index.html" aria-label="Checklist Cards home">
+					<span class="brand-mark" aria-hidden="true">CC</span>
+					<span>Checklist Cards</span>
+				</a>
+				<nav class="site-nav" aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="adult.html" aria-current="page">Adult</a>
+					<a href="paediatric.html">Paediatric</a>
+				</nav>
+			</div>
+		</header>
+
+		<main class="site-shell checklist-page">
+			<section class="page-intro">
+				<a class="back-link" href="index.html">Checklist library</a>
+				<p class="eyebrow">Adult airway</p>
+				<h1>Adult intubation checklist</h1>
+				<p class="hero-copy">
+					Work through the preparation prompts with the team. Tick items as
+					they are completed.
+				</p>
+			</section>
+
+			<form class="checklist-form" data-checklist>
+				<div class="progress-card" aria-live="polite">
+					<div class="progress-copy">
+						<strong>Checklist progress</strong>
+						<span data-progress-label>0 items checked</span>
+					</div>
+					<progress data-progress max="1" value="0" aria-label="Checklist completion"></progress>
+					<button class="text-button" type="button" data-reset>Reset ticks</button>
+				</div>
+
+				<div class="check-grid">
+					<section class="check-panel panel-blue" aria-labelledby="patient-title">
+						<div class="panel-heading">
+							<span class="step-index">01</span>
+							<div>
+								<p class="panel-kicker">Preparation</p>
+								<h2 id="patient-title">Prepare the patient</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li>
+								<label class="check-row"><input type="checkbox" /><span>Reliable IV / IO access</span></label>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Optimise position</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Sit-up?</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Mattress hard</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Airway assessment</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Identify cricothyroid membrane</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Awake intubation option?</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Optimal preoxygenation</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>3 mins or EtO₂ &gt; 85%</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Consider CPAP / NIV</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Nasal O₂</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Optimise patient state</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Fluid / pressor / inotrope</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Aspirate NG tube</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Delayed sequence induction</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Allergies?</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>↑ Potassium risk?</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Avoid suxamethonium</span></label></li>
+								</ul>
+							</li>
+						</ul>
+					</section>
+
+					<section class="check-panel panel-pink" aria-labelledby="equipment-title">
+						<div class="panel-heading">
+							<span class="step-index">02</span>
+							<div>
+								<p class="panel-kicker">Preparation</p>
+								<h2 id="equipment-title">Prepare the equipment</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Apply monitors</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>SpO₂ / waveform ETCO₂ / ECG / BP</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Check equipment</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Tracheal tubes x 2 – cuffs checked</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Direct laryngoscopes x 2</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Videolaryngoscopes x 2</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Bougie / stylet</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Working suction</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Supraglottic airways</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Guedel / nasal airways</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Flexible scope / Aintree</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>FONA set</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Check drugs</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Consider ketamine</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Relaxant</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Pressor / inotrope</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Maintenance sedation</span></label></li>
+								</ul>
+							</li>
+						</ul>
+					</section>
+
+					<section class="check-panel panel-blue" aria-labelledby="team-title">
+						<div class="panel-heading">
+							<span class="step-index">03</span>
+							<div>
+								<p class="panel-kicker">Team</p>
+								<h2 id="team-title">Prepare the team</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Allocate roles</span></label>
+								<p class="helper-text">One person may have more than one role.</p>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Team Leader</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>1st Intubator</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>2nd Intubator</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Cricoid force</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Intubator’s assistant</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Drugs</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Monitoring patient</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Runner</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>MILS (if indicated)</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Who will perform FONA?</span></label></li>
+								</ul>
+							</li>
+							<li><label class="check-row"><input type="checkbox" /><span>Who do we call for help?</span></label></li>
+							<li><label class="check-row"><input type="checkbox" /><span>Who is noting the time?</span></label></li>
+						</ul>
+					</section>
+
+					<section class="check-panel panel-pink" aria-labelledby="difficulty-title">
+						<div class="panel-heading">
+							<span class="step-index">04</span>
+							<div>
+								<p class="panel-kicker">Contingency</p>
+								<h2 id="difficulty-title">Prepare for difficulty</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li><label class="check-row"><input type="checkbox" /><span>Can we wake the patient if intubation fails?</span></label></li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Verbalise “Airway Plan is:”</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Plan A: drugs &amp; laryngoscopy</span></label></li>
+									<li class="plain-list-item">
+										<span class="plain-list-label">Plan B/C:</span>
+										<ul class="sub-list">
+											<li><label class="check-row"><input type="checkbox" /><span>Supraglottic airway</span></label></li>
+											<li><label class="check-row"><input type="checkbox" /><span>Face-mask</span></label></li>
+											<li><label class="check-row"><input type="checkbox" /><span>Fibreoptic intubation via supraglottic airway</span></label></li>
+										</ul>
+									</li>
+									<li class="task-cluster">
+										<label class="check-row"><input type="checkbox" /><span>Plan D: FONA</span></label>
+										<ul class="sub-list">
+											<li><label class="check-row"><input type="checkbox" /><span>Scalpel-bougie-tube</span></label></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<li><label class="check-row"><input type="checkbox" /><span>Does anyone have questions or concerns?</span></label></li>
+						</ul>
+					</section>
+				</div>
+			</form>
+		</main>
+
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<span>Checklist Cards</span>
+				<a href="index.html">Return to the library</a>
+			</div>
+		</footer>
+	</body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-GB">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="Paediatric intubation preparation checklist and reference tables."
+		/>
+		<title>Paediatric intubation checklist | Checklist Cards</title>
+		<link rel="stylesheet" href="styles.css" />
+		<script src="app.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="header-inner">
+				<a class="brand" href="index.html" aria-label="Checklist Cards home">
+					<span class="brand-mark" aria-hidden="true">CC</span>
+					<span>Checklist Cards</span>
+				</a>
+				<nav class="site-nav" aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="adult.html">Adult</a>
+					<a href="paediatric.html" aria-current="page">Paediatric</a>
+				</nav>
+			</div>
+		</header>
+
+		<main class="site-shell checklist-page">
+			<section class="page-intro">
+				<a class="back-link" href="index.html">Checklist library</a>
+				<p class="eyebrow">Paediatric airway</p>
+				<h1>Paediatric intubation checklist</h1>
+				<p class="hero-copy">
+					Preparation prompts and reference information transcribed from the
+					paediatric card.
+				</p>
+			</section>
+
+			<form class="checklist-form" data-checklist>
+				<div class="progress-card" aria-live="polite">
+					<div class="progress-copy">
+						<strong>Checklist progress</strong>
+						<span data-progress-label>0 items checked</span>
+					</div>
+					<progress data-progress max="1" value="0" aria-label="Checklist completion"></progress>
+					<button class="text-button" type="button" data-reset>Reset ticks</button>
+				</div>
+
+				<div class="check-grid">
+					<section class="check-panel panel-blue" aria-labelledby="paeds-patient-title">
+						<div class="panel-heading">
+							<span class="step-index">01</span>
+							<div>
+								<p class="panel-kicker">Preparation</p>
+								<h2 id="paeds-patient-title">Patient preparation</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li><label class="check-row"><input type="checkbox" /><span>Checked &amp; secure IV/IO access</span></label></li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Patient positioning</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Consider shoulder roll (&lt;2 yrs)</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Optimise circulation</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Fluid bolus (10mls/kg)</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Consider inotrope infusion</span></label></li>
+								</ul>
+							</li>
+							<li><label class="check-row"><input type="checkbox" /><span>Allergies?</span></label></li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Preoxygenate</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>100% O₂ for 3 mins</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>CPAP via T-piece</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Optiflow</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Communication</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Local retrieval service aware?</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Parents</span></label></li>
+								</ul>
+							</li>
+						</ul>
+					</section>
+
+					<section class="check-panel panel-pink" aria-labelledby="paeds-equipment-title">
+						<div class="panel-heading">
+							<span class="step-index">02</span>
+							<div>
+								<p class="panel-kicker">Preparation</p>
+								<h2 id="paeds-equipment-title">Equipment preparation</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Apply monitors</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>SpO₂ / waveform EtCO₂ / ECG / BP</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Consider defibrillator (energy 4J/kg)</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Check equipment</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Working suction</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>2 × laryngoscopes</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Video laryngoscope</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Bougie</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>ET tube + and − half a size</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Magill forceps</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Guedel (OPA)</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Supraglottic airway (LMA™)</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Tape/tie</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Suction catheters</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>NG tube + aspirated</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Ventilator / circuit set up</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>FONA set / difficult airway trolley</span></label></li>
+								</ul>
+							</li>
+						</ul>
+					</section>
+
+					<section class="check-panel panel-blue" aria-labelledby="paeds-final-title">
+						<div class="panel-heading">
+							<span class="step-index">03</span>
+							<div>
+								<p class="panel-kicker">Team</p>
+								<h2 id="paeds-final-title">Final preparation</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Drugs</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Drug printout</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Induction agent / Relaxant</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Vasopressor / fluid bolus ready</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Flushes</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Maintenance sedation</span></label></li>
+								</ul>
+							</li>
+							<li class="task-cluster">
+								<label class="check-row"><input type="checkbox" /><span>Allocate roles</span></label>
+								<ul class="sub-list">
+									<li><label class="check-row"><input type="checkbox" /><span>Introductions</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Team leader</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Intubator 1 and 2</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Assistant</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Drugs</span></label></li>
+									<li><label class="check-row"><input type="checkbox" /><span>Runner</span></label></li>
+								</ul>
+							</li>
+						</ul>
+					</section>
+
+					<section class="check-panel panel-pink" aria-labelledby="paeds-difficulty-title">
+						<div class="panel-heading">
+							<span class="step-index">04</span>
+							<div>
+								<p class="panel-kicker">Contingency</p>
+								<h2 id="paeds-difficulty-title">Prepare for difficulty</h2>
+							</div>
+						</div>
+						<ul class="check-list">
+							<li><label class="check-row"><input type="checkbox" /><span>Plan A: Drugs + laryngoscopy</span></label></li>
+							<li><label class="check-row"><input type="checkbox" /><span>Plan B: Insert LMA</span></label></li>
+							<li><label class="check-row"><input type="checkbox" /><span>Plan C: 2-hand BMV + OPA ± NG tube</span></label></li>
+							<li class="callout-list-item">
+								<p class="callout-text">Consider equipment failure + position</p>
+							</li>
+							<li><label class="check-row"><input type="checkbox" /><span>Plan D: Declare CICO, FONA</span></label></li>
+							<li><label class="check-row"><input type="checkbox" /><span>Any questions or concerns?</span></label></li>
+						</ul>
+					</section>
+				</div>
+
+				<section class="reference-section" aria-labelledby="reference-title">
+					<div class="section-heading">
+						<div>
+							<p class="eyebrow">Quick reference</p>
+							<h2 id="reference-title">Drug and equipment reference</h2>
+						</div>
+					</div>
+						<section class="reference-card" aria-labelledby="drug-table-title">
+							<p class="panel-kicker">Dose table</p>
+							<h3 id="drug-table-title">Drug doses</h3>
+							<div class="table-wrap">
+								<table class="reference-table dose-table">
+									<thead>
+										<tr><th scope="col">Drug</th><th scope="col">Dose</th></tr>
+									</thead>
+									<tbody>
+										<tr><th scope="row">Ketamine</th><td>IV 1–2 mg/kg; IM 4 mg/kg</td></tr>
+										<tr><th scope="row">Suxamethonium</th><td>IV 1.5 mg/kg; IM 4 mg/kg</td></tr>
+										<tr><th scope="row">Rocuronium</th><td>IV 1 mg/kg</td></tr>
+										<tr><th scope="row">Fentanyl</th><td>IV 1–2 mcg/kg</td></tr>
+										<tr><th scope="row">Lorazepam</th><td>IV 0.1 mg/kg</td></tr>
+										<tr><th scope="row">Midazolam</th><td>IV 0.1 mg/kg</td></tr>
+										<tr><th scope="row">Atropine</th><td>IV 20 mcg/kg</td></tr>
+										<tr><th scope="row">Adrenaline</th><td> Arrest: 0.1 mL/kg IV/IO of 1:10,000 (10mcg/ml) <br/> 
+																				Lite: Arrest dose + saline to 10ml (1mcg/kg/mL); 0.5-1ml boluses to effect 
+																			</td>
+																		</tr>
+									</tbody>
+								</table>
+							</div>
+						</section>
+					</div>
+
+					<section class="reference-card age-card" aria-labelledby="age-table-title">
+						<p class="panel-kicker">Age-based values</p>
+						<h3 id="age-table-title">Paediatric reference table</h3>
+						<p class="table-note">The 3.0 cuffed ETT entry spans birth and 6 months on the card. The 2 (10–20 kg) LMA entry spans 12 months to ages 4–5; the 2.5 (20–30 kg) entry spans ages 6–7 and 8–9.</p>
+						<div class="table-wrap">
+							<table class="reference-table age-table">
+								<thead>
+									<tr>
+										<th scope="col">Age</th><th scope="col">Birth</th><th scope="col">6m</th><th scope="col">12m</th><th scope="col">2–3</th><th scope="col">4–5</th><th scope="col">6–7</th><th scope="col">8–9</th><th scope="col">10–12</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr><th scope="row">Weight (kg)</th><td>3.5</td><td>7</td><td>10</td><td>12–14</td><td>16–18</td><td>20–22</td><td>24–26</td><td>28–40</td></tr>
+									<tr><th scope="row">HR awake</th><td>120–170</td><td>110–160</td><td>110–160</td><td>90–150</td><td>80–135</td><td>80–130</td><td>70–120</td><td>65–115</td></tr>
+									<tr><th scope="row">RR (/min)</th><td>25–50</td><td>20–40</td><td>20–40</td><td>20–30</td><td>20–30</td><td>20–30</td><td>15–25</td><td>12–25</td></tr>
+									<tr><th scope="row">Cuffed ETT (mm)</th><td colspan="2">3.0 (3–7 kg)</td><td>3.5 (8–10 kg)</td><td>4.0</td><td>4.5</td><td>5.0</td><td>5.5</td><td>6.0–6.5</td></tr>
+									<tr><th scope="row">Oral ETT (cm)</th><td>9</td><td>11.5</td><td>12</td><td>13–13.5</td><td>14–14.5</td><td>15–15.5</td><td>16–16.5</td><td>17–18</td></tr>
+									<tr><th scope="row">LMA size (kg)</th><td>1 (≤5)</td><td>1.5 (5–10)</td><td colspan="3">2 (10–20)</td><td colspan="2">2.5 (20–30)</td><td>2.5 (&lt;30)<br />3 (30–50)</td></tr>
+									<tr><th scope="row">Mac blade</th><td>0</td><td>1</td><td>1–2</td><td>1–2</td><td>2</td><td>2</td><td>2–3</td><td>2–3</td></tr>
+								</tbody>
+							</table>
+						</div>
+					</section>
+				</section>
+			</form>
+		</main>
+
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<span>Checklist Cards</span>
+				<a href="index.html">Return to the library</a>
+			</div>
+		</footer>
+	</body>
+</html>

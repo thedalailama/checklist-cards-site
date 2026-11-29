@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="A simple library of adult and paediatric intubation checklists."
+		/>
+		<title>Checklist Cards | Airway checklist library</title>
+		<link rel="stylesheet" href="styles.css" />
+		<script src="app.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="header-inner">
+				<a class="brand" href="index.html" aria-label="Checklist Cards home">
+					<span>Checklist Cards</span>
+				</a>
+				<nav class="site-nav" aria-label="Main navigation">
+					<a href="index.html" aria-current="page">Home</a>
+					<a href="adult.html">Adult</a>
+					<a href="paediatric.html">Paediatric</a>
+				</nav>
+			</div>
+		</header>
+
+		<main class="site-shell">
+			<section class="hero">
+				<p class="eyebrow">Airway checklist library</p>
+				<h1>Clear steps for a complex moment.</h1>
+				<p class="hero-copy">
+					Browse the adult and paediatric intubation checklists. Open a checklist
+					to work through its items, view the reference tables, or print a copy.
+				</p>
+			</section>
+
+			<section class="library-section" aria-labelledby="library-title">
+				<div class="section-heading">
+					<div>
+						<p class="eyebrow">The library</p>
+						<h2 id="library-title">Choose a checklist</h2>
+					</div>
+					<p class="item-count">2 checklists</p>
+				</div>
+
+				<div class="card-grid">
+					<a class="library-card adult-card" href="adult.html">
+						<span class="card-kicker">Adult airway</span>
+						<h3>Adult intubation checklist</h3>
+						<p>
+							Prepare the patient, equipment, team, and plan for difficulty.
+						</p>
+						<span class="card-action">Open adult checklist</span>
+					</a>
+
+					<a class="library-card paediatric-card" href="paediatric.html">
+						<span class="card-kicker">Paediatric airway</span>
+						<h3>Paediatric intubation checklist</h3>
+						<p>
+							Preparation steps with paediatric drug and equipment reference
+							tables.
+						</p>
+						<span class="card-action">Open paediatric checklist</span>
+					</a>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<span>Checklist Cards</span>
+			</div>
+		</footer>
+	</body>
+</html>
